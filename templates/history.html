@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>User History</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>User Submission History</h2>
+
+      <div class="table-wrapper">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Skills / Resume Text</th>
+              <th>Recommended Job Role</th>
+              <th>Match %</th>
+              <th>Timestamp</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in rows %}
+            <tr>
+              <td>
+                {{ row[0][:100] }}{% if row[0]|length > 100 %}...{% endif %}
+              </td>
+              <td>{{ row[1] }}</td>
+              <td>{{ "%.2f"|format(row[2]) }}%</td>
+              <td>{{ row[3] }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      <br />
+      <a class="back-link" href="/">← Back to Home</a>
+    </div>
+  </body>
+</html>

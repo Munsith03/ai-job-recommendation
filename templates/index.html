@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Job Recommendation</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h2>AI Job Recommendation System</h2>
+
+      <form method="POST" enctype="multipart/form-data" class="input-form">
+        <input type="text" name="skills" placeholder="Or type your skills" />
+        <input type="file" name="resume" accept=".pdf" />
+        <button type="submit">Recommend Jobs</button>
+      </form>
+
+      {% if recommendations %}
+      <div class="recommendations">
+        <h3>Recommended Job Roles</h3>
+        <ul>
+          {% for job in recommendations %}
+          <li>
+            <strong>{{ job['job_role'] }}</strong> — {{
+            "%.2f"|format(job['match_percentage']) }}%
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      <br />
+      <a class="back-link" href="/history">View Submission History →</a>
+    </div>
+  </body>
+</html>

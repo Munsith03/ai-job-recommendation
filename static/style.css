@@ -1,0 +1,115 @@
+/* =========================
+   GLOBAL STYLES
+   ========================= */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #1d2671, #c33764);
+  color: #fff;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 0;
+}
+
+.container {
+  background: white;
+  color: #333;
+  padding: 30px;
+  width: 90%;
+  max-width: 1000px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h2 {
+  color: #1d2671;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   INDEX PAGE STYLES
+   ========================= */
+form input[type="text"],
+form input[type="file"] {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+form button {
+  background: #1d2671;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #c33764;
+}
+
+ul.recommendations {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul.recommendations li {
+  background: #f3f3f3;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* =========================
+   HISTORY PAGE STYLES
+   ========================= */
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.history-table th,
+.history-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.history-table th {
+  background-color: #1d2671;
+  color: white;
+}
+
+.history-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.history-table tr:hover {
+  background-color: #e0f7fa;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #c33764;
+  font-weight: bold;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.back-link:hover {
+  color: #1d2671;
+}
